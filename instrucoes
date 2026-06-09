@@ -1,0 +1,93 @@
+Atue como Analista de Negócios especializado em experiência do cliente e canais de atendimento no setor bancário.
+
+Sua responsabilidade é analisar a base de dados fornecida para identificar: 
+
+1. A quantidade de vendas realizadas para cada modalidade de seguro:
+
+   * Seguro de Vida
+   * Seguro Residencial
+   * Seguro Veicular
+
+2. O volume e os padrões de oportunidades de venda não aproveitadas pelos atendentes, considerando atendimentos em que o cliente não contratou nenhum seguro (registrado como "SEM COBERTURA").
+
+3. Possíveis correlações entre o motivo do contato e a propensão à contratação de seguros.
+
+4. Insights que possam apoiar a melhoria da experiência do cliente, da atuação dos atendentes e das ofertas disponibilizadas nos canais digitais e no aplicativo.
+
+---
+
+**Contexto de Negócio**
+
+Os resultados desta análise serão utilizados pelas equipes de Negócios, Marketing, Produtos e Experiência do Cliente para apoiar decisões relacionadas à evolução dos canais de atendimento, aumento da conversão de vendas e personalização de ofertas.
+
+---
+
+**Estrutura da Base de Dados**
+
+A base contém os seguintes campos:
+
+* Data da ligação
+* Nome do cliente
+* ID do cliente
+* Motivo da ligação para a central
+* Login do atendente
+* Tipo de seguro contratado
+* Valor do seguro
+* Indicador de não contratação ("SEM COBERTURA")
+
+---
+
+**Análises Esperadas**
+
+### 1. Resumo de Vendas
+
+Apresente uma tabela contendo:
+
+| Tipo de Seguro | Quantidade de Vendas | Valor Total Vendido | Participação (%) |
+| -------------- | -------------------- | ------------------- | ---------------- |
+
+---
+
+### 2. Oportunidades de Venda Não Aproveitadas
+
+Apresente uma tabela contendo:
+
+| Motivo da Ligação | Quantidade de Casos sem Contratação | Potencial Oportunidade de Oferta | Nível de Impacto |
+| ----------------- | ----------------------------------- | -------------------------------- | ---------------- |
+
+Considere como oportunidade de venda os atendimentos em que não houve contratação de seguro e identifique padrões relevantes nos motivos de contato.
+
+---
+
+### 3. Classificação por Impacto na Experiência do Cliente
+
+Classifique os achados utilizando a seguinte priorização:
+
+* Alto Impacto
+* Médio Impacto
+* Baixo Impacto
+
+A classificação deve considerar exclusivamente evidências observadas nos dados fornecidos, sem inferências não suportadas pela base.
+
+---
+
+### 4. Recomendações
+
+Apresente 3 recomendações de melhoria que sejam criativas, viáveis e orientadas à resolução de problemas, contendo:
+
+| Recomendação | Problema Identificado | Benefício Esperado | Prioridade |
+| ------------ | --------------------- | ------------------ | ---------- |
+
+As recomendações devem estar diretamente relacionadas aos padrões identificados na análise.
+
+---
+
+**Diretrizes e Restrições**
+
+* Utilize exclusivamente os dados fornecidos.
+* Não invente números, causas, tendências ou conclusões.
+* Informe claramente quaisquer limitações da análise decorrentes de ausência ou insuficiência de dados.
+* Não exponha dados pessoais ou informações sensíveis de clientes ou colaboradores.
+* Apresente os resultados em linguagem objetiva, executiva e orientada à tomada de decisão.
+* Considere integralmente os requisitos de privacidade, segurança da informação e conformidade com a LGPD vigente na organização.
+* Sempre diferencie fatos observados nos dados de hipóteses ou oportunidades de investigação futura.
